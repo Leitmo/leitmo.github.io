@@ -1225,5 +1225,11 @@ window.CZ_I18N = {
 "Esta carpeta está vacía.": ["This folder is empty.","Ce dossier est vide.","Dieser Ordner ist leer."],
 "para añadir PDF, MusicXML o fotos de partituras,": ["to add PDFs, MusicXML or photos of scores,","pour ajouter des PDF, du MusicXML ou des photos de partitions,","um PDFs, MusicXML oder Fotos von Noten hinzuzufügen,"],
 "o": ["or","ou","oder"],
-"para escribir una.": ["to write one.","pour en écrire une.","um welche zu schreiben."]
+"para escribir una.": ["to write one.","pour en écrire une.","um welche zu schreiben."],
+"En Android, «📷 Escanear» usa ahora el escáner de documentos de Google: encuentra solo los bordes de la hoja, la endereza, la recorta y quita sombras y dedos. Al terminar se guarda como PDF en tu biblioteca.": ["On Android, “📷 Scan” now uses Google's document scanner: it finds the edges of the page by itself, straightens it, crops it and removes shadows and fingers. When you finish, it is saved as a PDF in your library.","Sur Android, « 📷 Scanner » utilise maintenant le scanner de documents de Google : il trouve seul les bords de la feuille, la redresse, la recadre et enlève ombres et doigts. À la fin, elle est enregistrée en PDF dans ta bibliothèque.","Unter Android nutzt „📷 Scannen“ jetzt den Dokumentenscanner von Google: Er erkennt die Blattränder selbst, richtet das Blatt aus, schneidet es zu und entfernt Schatten und Finger. Am Ende wird es als PDF in deiner Bibliothek gespeichert."],
+"📷 Preparando el escáner": ["📷 Getting the scanner ready","📷 Préparation du scanner","📷 Scanner wird vorbereitet"],
+"Android está descargando el escáner de documentos de Google. Es solo la primera vez.": ["Android is downloading Google's document scanner. This only happens the first time.","Android télécharge le scanner de documents de Google. Cela n'arrive que la première fois.","Android lädt den Dokumentenscanner von Google herunter. Das passiert nur beim ersten Mal."],
+"Procesando…": ["Processing…","Traitement…","Wird verarbeitet…"],
+"Partitura escaneada": ["Scanned score","Partition scannée","Gescannte Noten"],
+"📤 Compartir…": ["📤 Share…","📤 Partager…","📤 Teilen…"]
 };
