@@ -42,6 +42,8 @@
   .btn svg { width: 34px; height: 34px; flex: none; }
   .btn.android, .btn.windows { background: #fff; color: var(--ink); }
   .btn.donate { background: var(--gold); color: var(--ink); }
+  .btn.web { background: #ffffff1f; color: #fff; border: 2px solid #ffffff66; }
+  .btn.web .gl { font-size: 28px; width: 34px; text-align: center; }
   .badges { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 10px; font-size: 14px; }
   .badges span { background: #ffffff1c; padding: 5px 12px; border-radius: 999px; }
   .shot { border-radius: 16px; box-shadow: 0 30px 60px #0007; width: 100%; display: block; border: 1px solid #ffffff33; }
@@ -79,7 +81,7 @@
 <nav><div class="wrap">
   <a class="logo" href="#"><img src="icon.svg" alt="">Leitmo</a>
   <div class="links">
-    <a href="#funciones" data-t="nav1">Funciones</a><a href="#capturas" data-t="nav2">Capturas</a><a href="#instalar" data-t="nav3">Instalar</a><a href="#ayudar" data-t="nav4">Ayudar</a>
+    <a href="#funciones" data-t="nav1">Funciones</a><a href="#capturas" data-t="nav2">Capturas</a><a href="#instalar" data-t="nav3">Instalar</a><a href="#ayudar" data-t="nav4">Ayudar</a><a href="app/" data-t="nav6">Usar online</a>
     <a class="cta" href="#descargar" data-t="nav5">Descargar</a>
   </div>
   <div class="lang" id="lang"><button data-l="es">ES</button><button data-l="en">EN</button><button data-l="fr">FR</button><button data-l="de">DE</button></div>
@@ -87,12 +89,13 @@
 
 <header class="hero"><div class="wrap">
   <div>
-    <div class="ver"><span data-t="ver">Última versión</span>: <b id="ver">2.17</b></div>
+    <div class="ver"><span data-t="ver">Última versión</span>: <b id="ver">2.18</b></div>
     <h1 data-t="h1">Tu música,<br><span>en una sola app.</span></h1>
     <p class="lead" data-t="lead">Leitmo es la app gratuita para músicos: aprende a leer notas jugando, afina, practica con metrónomo y lleva todas tus partituras contigo, con acompañamientos y grabación. Hecha por músicos, para músicos.</p>
     <div class="btns" id="descargar">
-      <a class="btn android" id="dl-android" href="https://drive.usercontent.google.com/download?id=1yG6jsf1F0SbpmOmilRGyIw7hdIMG85ri&amp;export=download&amp;confirm=t"><svg><use href="#i-android"/></svg><span><span data-t="dlA">Descargar para Android</span><small data-t="dlAs">Móviles y tablets</small></span></a>
-      <a class="btn windows" id="dl-windows" href="https://drive.usercontent.google.com/download?id=1dRHGkAPKQUiRECL1jnY2yrNqhKzC7At_&amp;export=download&amp;confirm=t"><svg><use href="#i-windows"/></svg><span><span data-t="dlW">Descargar para Windows</span><small data-t="dlWs">Ordenador (Windows 10 y 11)</small></span></a>
+      <a class="btn android" id="dl-android" href="https://drive.usercontent.google.com/download?id=1-6XrA5q7wi7DJQIhKI4fdXpU__7siCIq&amp;export=download&amp;confirm=t"><svg><use href="#i-android"/></svg><span><span data-t="dlA">Descargar para Android</span><small data-t="dlAs">Móviles y tablets</small></span></a>
+      <a class="btn windows" id="dl-windows" href="https://drive.usercontent.google.com/download?id=1ZGdGNWWr95aaNS6qYZlkhWMEoLFpEoAI&amp;export=download&amp;confirm=t"><svg><use href="#i-windows"/></svg><span><span data-t="dlW">Descargar para Windows</span><small data-t="dlWs">Ordenador (Windows 10 y 11)</small></span></a>
+      <a class="btn web" id="go-web" href="app/"><span class="gl">🌐</span><span><span data-t="dlO">Usar en el navegador</span><small data-t="dlOs">iPhone, iPad y Mac · sin instalar</small></span></a>
     </div>
     <div class="badges"><span data-t="b1">✔ Gratis</span><span data-t="b2">✔ Sin anuncios</span><span data-t="b3">✔ Sin cuentas</span><span data-t="b4">✔ Funciona sin internet</span><span>✔ Español · English · Français · Deutsch</span></div>
   </div>
@@ -110,6 +113,7 @@
     <div class="card"><div class="ic">🎧</div><h3 data-t="f5t">Acompañamientos</h3><p data-t="f5">Pon el audio de la obra junto a la partitura, más lento sin cambiar el tono y repitiendo un fragmento.</p></div>
     <div class="card"><div class="ic">🔴</div><h3 data-t="f6t">Grábate</h3><p data-t="f6">En audio o en vídeo mientras lees la partitura, con calidad alta. Tus grabaciones son solo tuyas.</p></div>
     <div class="card"><div class="ic">📶</div><h3 data-t="f7t">Comparte sin internet</h3><p data-t="f7">Pasa partituras a un compañero que esté cerca, por Bluetooth y con un código de seguridad.</p></div>
+    <div class="card"><div class="ic">👂</div><h3 data-t="f9t">Entrena el oído</h3><p data-t="f9">Ejercicios de intervalos, de 2ª a 8ª, melódicos y armónicos, con el instrumento que elijas.</p></div>
     <div class="card"><div class="ic">🖨️</div><h3 data-t="f8t">De papel a partitura digital</h3><p data-t="f8">Convierte un PDF o una foto en una partitura que suena (MusicXML), con el ordenador.</p></div>
   </div>
 </div></section>
@@ -160,12 +164,16 @@
       <li data-t="x1">Pulsa <b>Descargar para Windows</b> y baja <b>Leitmo-Setup-….exe</b>.</li>
       <li data-t="x2">Ábrelo. Si Windows avisa, pulsa <b>Más información → Ejecutar de todas formas</b>.</li>
       <li data-t="x3">Se instala y se abre sola.</li></ol></div>
+    <div><h3 class="os"><span style="font-size:28px">🌐</span><span data-t="oT">iPhone, iPad y Mac</span></h3><ol class="steps">
+      <li data-t="o1">Abre <a href="app/"><b>leitmo.github.io/app</b></a> en Safari (o pulsa <b>Usar en el navegador</b>).</li>
+      <li data-t="o2">En iPhone y iPad: <b>Compartir → Añadir a pantalla de inicio</b>. Tendrás el icono de Leitmo como una app más.</li>
+      <li data-t="o3">Ahí tienes el <b>Cazanotas</b> (con el entreno de oído), el <b>afinador</b> y el <b>metrónomo</b>. Las <b>partituras</b> solo están, de momento, en la app de Android y Windows.</li></ol></div>
   </div>
   <div style="margin-top:40px">
     <details><summary data-t="q1">¿Es de verdad gratis?</summary><p data-t="r1">Sí. Sin anuncios, sin cuentas y sin suscripciones. Las donaciones son voluntarias.</p></details>
     <details><summary data-t="q2">¿Qué datos recoge?</summary><p data-t="r2">Ninguno personal. Solo un recuento anónimo (un número al azar, la versión, si es tablet u ordenador y el idioma) para saber cuántos músicos la usan, y se puede desactivar en Ajustes. Tus partituras y grabaciones se quedan en tu aparato.</p></details>
     <details><summary data-t="q3">¿Por qué no está en Google Play?</summary><p data-t="r3">De momento se distribuye directamente para mantenerla gratis y sin intermediarios. Descárgala solo desde esta página: Leitmo avisa si alguien instala una copia modificada.</p></details>
-    <details><summary data-t="q4">¿Funciona en iPhone o iPad?</summary><p data-t="r4">Todavía no. Está disponible para Android y Windows.</p></details>
+    <details><summary data-t="q4">¿Funciona en iPhone, iPad o Mac?</summary><p data-t="r4">Sí, desde el navegador: el Cazanotas, el afinador y el metrónomo funcionan en <a href="app/">leitmo.github.io/app</a>, sin instalar nada. La app completa, con partituras, es de momento para Android y Windows.</p></details>
   </div>
 </div></section>
 
@@ -204,7 +212,17 @@ en: {
  q1: 'Is it really free?', r1: 'Yes. No ads, no accounts and no subscriptions. Donations are optional.',
  q2: 'What data does it collect?', r2: 'Nothing personal. Only an anonymous count (a random number, the version, tablet or computer, and the language) to know how many musicians use it, and you can turn it off in Settings. Your scores and recordings stay on your device.',
  q3: 'Why isn\'t it on Google Play?', r3: 'For now it is distributed directly to keep it free and without middlemen. Only download it from this page: Leitmo warns you if someone installs a modified copy.',
- q4: 'Does it work on iPhone or iPad?', r4: 'Not yet. It is available for Android and Windows.',
+ q4: "Does it work on iPhone, iPad or Mac?",
+ r4: "Yes, in the browser: Cazanotas, the tuner and the metronome work at <a href=\"app/\">leitmo.github.io/app</a>, with nothing to install. The full app, with scores, is for Android and Windows for now.",
+ nav6: "Use online",
+ dlO: "Use in the browser",
+ dlOs: "iPhone, iPad and Mac · no install",
+ f9t: "Train your ear",
+ f9: "Interval exercises, from 2nds to octaves, melodic and harmonic, with the instrument you choose.",
+ oT: "iPhone, iPad and Mac",
+ o1: "Open <a href=\"app/\"><b>leitmo.github.io/app</b></a> in Safari (or tap <b>Use in the browser</b>).",
+ o2: "On iPhone and iPad: <b>Share → Add to Home Screen</b>. You will have the Leitmo icon like any other app.",
+ o3: "There you have <b>Cazanotas</b> (with ear training), the <b>tuner</b> and the <b>metronome</b>. <b>Scores</b> are only in the Android and Windows app for now.",
  rights: 'All rights reserved.', devp: '🚧 Work in progress', contact: 'Contact', sounds: 'Sounds'
 },
 fr: {
@@ -236,7 +254,17 @@ fr: {
  q1: 'Est-elle vraiment gratuite ?', r1: 'Oui. Sans publicité, sans compte et sans abonnement. Les dons sont facultatifs.',
  q2: 'Quelles données collecte-t-elle ?', r2: 'Aucune donnée personnelle. Seulement un comptage anonyme (un nombre aléatoire, la version, tablette ou ordinateur, et la langue) pour savoir combien de musiciens l\'utilisent, désactivable dans les Réglages. Tes partitions et enregistrements restent sur ton appareil.',
  q3: 'Pourquoi n\'est-elle pas sur Google Play ?', r3: 'Pour l\'instant, elle est distribuée directement pour rester gratuite et sans intermédiaire. Télécharge-la uniquement depuis cette page : Leitmo prévient si quelqu\'un installe une copie modifiée.',
- q4: 'Fonctionne-t-elle sur iPhone ou iPad ?', r4: 'Pas encore. Elle est disponible pour Android et Windows.',
+ q4: "Fonctionne-t-elle sur iPhone, iPad ou Mac ?",
+ r4: "Oui, dans le navigateur : Cazanotas, l’accordeur et le métronome fonctionnent sur <a href=\"app/\">leitmo.github.io/app</a>, sans rien installer. L’appli complète, avec les partitions, est pour l’instant sur Android et Windows.",
+ nav6: "En ligne",
+ dlO: "Utiliser dans le navigateur",
+ dlOs: "iPhone, iPad et Mac · sans installer",
+ f9t: "Entraîne ton oreille",
+ f9: "Exercices d’intervalles, de la seconde à l’octave, mélodiques et harmoniques, avec l’instrument de ton choix.",
+ oT: "iPhone, iPad et Mac",
+ o1: "Ouvre <a href=\"app/\"><b>leitmo.github.io/app</b></a> dans Safari (ou touche <b>Utiliser dans le navigateur</b>).",
+ o2: "Sur iPhone et iPad : <b>Partager → Sur l’écran d’accueil</b>. Tu auras l’icône de Leitmo comme une autre appli.",
+ o3: "Tu y trouveras <b>Cazanotas</b> (avec l’entraînement de l’oreille), l’<b>accordeur</b> et le <b>métronome</b>. Les <b>partitions</b> ne sont pour l’instant que dans l’appli Android et Windows.",
  rights: 'Tous droits réservés.', devp: '🚧 Projet en développement', contact: 'Contact', sounds: 'Sons'
 },
 de: {
@@ -268,7 +296,17 @@ de: {
  q1: 'Ist sie wirklich kostenlos?', r1: 'Ja. Ohne Werbung, ohne Konto und ohne Abo. Spenden sind freiwillig.',
  q2: 'Welche Daten sammelt sie?', r2: 'Keine persönlichen. Nur eine anonyme Zählung (eine Zufallszahl, die Version, Tablet oder Computer und die Sprache), um zu wissen, wie viele Musiker sie nutzen; abschaltbar in den Einstellungen. Deine Noten und Aufnahmen bleiben auf deinem Gerät.',
  q3: 'Warum ist sie nicht bei Google Play?', r3: 'Vorerst wird sie direkt verteilt, damit sie kostenlos und ohne Zwischenhändler bleibt. Lade sie nur von dieser Seite herunter: Leitmo warnt, wenn jemand eine veränderte Kopie installiert.',
- q4: 'Funktioniert sie auf iPhone oder iPad?', r4: 'Noch nicht. Sie ist für Android und Windows verfügbar.',
+ q4: "Funktioniert sie auf iPhone, iPad oder Mac?",
+ r4: "Ja, im Browser: Cazanotas, Stimmgerät und Metronom laufen unter <a href=\"app/\">leitmo.github.io/app</a>, ohne Installation. Die vollständige App mit Noten gibt es vorerst für Android und Windows.",
+ nav6: "Online nutzen",
+ dlO: "Im Browser nutzen",
+ dlOs: "iPhone, iPad und Mac · ohne Installation",
+ f9t: "Gehörbildung",
+ f9: "Intervallübungen von der Sekunde bis zur Oktave, melodisch und harmonisch, mit dem Instrument deiner Wahl.",
+ oT: "iPhone, iPad und Mac",
+ o1: "Öffne <a href=\"app/\"><b>leitmo.github.io/app</b></a> in Safari (oder tippe auf <b>Im Browser nutzen</b>).",
+ o2: "Auf iPhone und iPad: <b>Teilen → Zum Home-Bildschirm</b>. Dann hast du das Leitmo-Symbol wie jede andere App.",
+ o3: "Dort findest du <b>Cazanotas</b> (mit Gehörbildung), das <b>Stimmgerät</b> und das <b>Metronom</b>. <b>Noten</b> gibt es vorerst nur in der App für Android und Windows.",
  rights: 'Alle Rechte vorbehalten.', devp: '🚧 Projekt in Entwicklung', contact: 'Kontakt', sounds: 'Klänge'
 }};
 const ES = { title: document.title };
