@@ -1231,5 +1231,7 @@ window.CZ_I18N = {
 "Android está descargando el escáner de documentos de Google. Es solo la primera vez.": ["Android is downloading Google's document scanner. This only happens the first time.","Android télécharge le scanner de documents de Google. Cela n'arrive que la première fois.","Android lädt den Dokumentenscanner von Google herunter. Das passiert nur beim ersten Mal."],
 "Procesando…": ["Processing…","Traitement…","Wird verarbeitet…"],
 "Partitura escaneada": ["Scanned score","Partition scannée","Gescannte Noten"],
-"📤 Compartir…": ["📤 Share…","📤 Partager…","📤 Teilen…"]
+"📤 Compartir…": ["📤 Share…","📤 Partager…","📤 Teilen…"],
+"Todo Leitmo en el navegador, sin instalar nada: Cazanotas, afinador, metrónomo, partituras y agenda.": ["All of Leitmo in the browser, with nothing to install: Cazanotas, tuner, metronome, scores and planner.","Tout Leitmo dans le navigateur, sans rien installer : Cazanotas, accordeur, métronome, partitions et agenda.","Ganz Leitmo im Browser, ohne Installation: Cazanotas, Stimmgerät, Metronom, Noten und Kalender."],
+"La versión web (iPhone, iPad y Mac) ya tiene todo Leitmo: Cazanotas, afinador, metrónomo, partituras y agenda.": ["The web version (iPhone, iPad and Mac) now has all of Leitmo: Cazanotas, tuner, metronome, scores and planner.","La version web (iPhone, iPad et Mac) a maintenant tout Leitmo : Cazanotas, accordeur, métronome, partitions et agenda.","Die Webversion (iPhone, iPad und Mac) hat jetzt ganz Leitmo: Cazanotas, Stimmgerät, Metronom, Noten und Kalender."]
 };
