@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Leitmo — la app gratuita para músicos: leer notas, afinador, metrónomo y partituras</title>
-<meta name="description" content="Leitmo es una app gratuita y sin anuncios para músicos: juego para aprender a leer notas, afinador, metrónomo, biblioteca de partituras, acompañamientos y grabación. Para Android y Windows.">
+<title>Leitmo — la app gratuita para músicos</title>
+<meta name="description" content="Leitmo es una app gratuita y sin anuncios para músicos: juego para aprender a leer notas, afinador, metrónomo, partituras, acompañamientos y grabación. Para Android y Windows.">
 <meta property="og:title" content="Leitmo — la app gratuita para músicos">
 <meta property="og:description" content="Aprende a leer notas jugando, afina, practica con metrónomo y lleva todas tus partituras contigo. Gratis y sin anuncios.">
 <meta property="og:image" content="img/p0.jpg">
@@ -16,26 +16,30 @@
   body { margin: 0; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); }
   a { color: inherit; }
   .wrap { width: min(1120px, 100% - 40px); margin: 0 auto; }
-  nav { position: sticky; top: 0; z-index: 10; background: rgba(23, 21, 58, .85); backdrop-filter: blur(10px); color: #fff; }
-  nav .wrap { display: flex; align-items: center; gap: 22px; height: 62px; }
+  nav { position: sticky; top: 0; z-index: 10; background: rgba(23, 21, 58, .88); backdrop-filter: blur(10px); color: #fff; }
+  nav .wrap { display: flex; align-items: center; gap: 18px; height: 62px; }
   nav .logo { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 22px; text-decoration: none; }
   nav .logo img { width: 34px; height: 34px; }
-  nav .links { margin-left: auto; display: flex; gap: 20px; font-size: 15px; }
+  nav .links { margin-left: auto; display: flex; gap: 18px; font-size: 15px; align-items: center; }
   nav .links a { text-decoration: none; opacity: .85; } nav .links a:hover { opacity: 1; }
-  @media (max-width: 720px) { nav .links a:not(.cta) { display: none; } }
+  @media (max-width: 820px) { nav .links a:not(.cta) { display: none; } }
   .cta { background: var(--gold); color: var(--ink) !important; padding: 7px 16px; border-radius: 999px; font-weight: 700; opacity: 1 !important; }
-  header.hero { background: radial-gradient(circle at 80% 10%, #00c2d155, transparent 45%), linear-gradient(135deg, #5b3df5, #3a1fb8 60%, #241173); color: #fff; padding: 70px 0 90px; overflow: hidden; }
+  .lang { display: flex; gap: 4px; }
+  .lang button { background: transparent; color: #fff; border: 1.5px solid #ffffff40; border-radius: 8px; padding: 3px 7px; font: 700 13px system-ui; cursor: pointer; opacity: .75; }
+  .lang button.on { background: #fff; color: var(--ink); opacity: 1; }
+  header.hero { background: radial-gradient(circle at 80% 10%, #00c2d155, transparent 45%), linear-gradient(135deg, #5b3df5, #3a1fb8 60%, #241173); color: #fff; padding: 64px 0 90px; overflow: hidden; }
   .hero .wrap { display: grid; grid-template-columns: 1.05fr 1fr; gap: 50px; align-items: center; }
   @media (max-width: 900px) { .hero .wrap { grid-template-columns: 1fr; } }
-  .hero h1 { font-size: clamp(40px, 6vw, 68px); line-height: 1.05; margin: 0 0 18px; letter-spacing: -1px; }
+  .hero h1 { font-size: clamp(40px, 6vw, 66px); line-height: 1.05; margin: 0 0 18px; letter-spacing: -1px; }
   .hero h1 span { background: linear-gradient(90deg, var(--gold), #ff9d5c); -webkit-background-clip: text; background-clip: text; color: transparent; }
-  .hero p.lead { font-size: 20px; opacity: .92; margin: 0 0 28px; max-width: 34em; }
+  .hero p.lead { font-size: 20px; opacity: .92; margin: 0 0 26px; max-width: 34em; }
+  .ver { display: inline-block; background: #ffffff22; border: 1px solid #ffffff44; padding: 3px 12px; border-radius: 999px; font-size: 14px; margin-bottom: 16px; }
   .btns { display: flex; flex-wrap: wrap; gap: 12px; }
-  .btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 22px; border-radius: 14px; font-weight: 700; text-decoration: none; font-size: 17px; transition: transform .15s, box-shadow .15s; }
+  .btn { display: inline-flex; align-items: center; gap: 12px; padding: 13px 22px 13px 16px; border-radius: 14px; font-weight: 700; text-decoration: none; font-size: 17px; transition: transform .15s, box-shadow .15s; line-height: 1.25; }
   .btn:hover { transform: translateY(-2px); box-shadow: 0 10px 24px #0004; }
-  .btn small { display: block; font-weight: 500; font-size: 12.5px; opacity: .8; }
-  .btn.android { background: #fff; color: var(--ink); }
-  .btn.windows { background: #ffffff1f; color: #fff; border: 1.5px solid #ffffff66; }
+  .btn small { display: block; font-weight: 500; font-size: 12.5px; opacity: .75; }
+  .btn svg { width: 34px; height: 34px; flex: none; }
+  .btn.android, .btn.windows { background: #fff; color: var(--ink); }
   .btn.donate { background: var(--gold); color: var(--ink); }
   .badges { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 10px; font-size: 14px; }
   .badges span { background: #ffffff1c; padding: 5px 12px; border-radius: 999px; }
@@ -50,15 +54,15 @@
   .card h3 { margin: 8px 0 6px; font-size: 20px; }
   .card p { margin: 0; color: var(--soft); font-size: 15.5px; }
   .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
-  .gallery figure { margin: 0; } .gallery figcaption { text-align: center; color: var(--soft); margin-top: 10px; font-size: 15px; }
+  .gallery figure { margin: 0; } .gallery figcaption { text-align: center; color: #c9c6ee; margin-top: 10px; font-size: 15px; }
   .dark { background: var(--ink); color: #fff; } .dark .sub { color: #c9c6ee; }
-  .dark .card { background: #ffffff10; box-shadow: none; } .dark .card p { color: #d6d3f5; }
   .donate-box { background: linear-gradient(135deg, #fff6d6, #ffe3c7); border-radius: 26px; padding: 44px; display: grid; grid-template-columns: 1.4fr 1fr; gap: 30px; align-items: center; }
   @media (max-width: 800px) { .donate-box { grid-template-columns: 1fr; padding: 28px; } }
   .donate-box ul { margin: 10px 0 0; padding-left: 20px; color: #5b4630; }
   .steps { counter-reset: s; list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
   .steps li { counter-increment: s; background: #fff; border-radius: 14px; padding: 14px 18px 14px 60px; position: relative; }
   .steps li::before { content: counter(s); position: absolute; left: 16px; top: 13px; width: 30px; height: 30px; border-radius: 50%; background: var(--a); color: #fff; font-weight: 800; display: grid; place-items: center; }
+  h3.os { display: flex; align-items: center; gap: 10px; } h3.os svg { width: 30px; height: 30px; }
   details { background: #fff; border-radius: 14px; padding: 16px 20px; margin-bottom: 12px; }
   summary { cursor: pointer; font-weight: 700; }
   footer { background: #100e2c; color: #b9b6dc; padding: 40px 0; font-size: 14.5px; }
@@ -67,98 +71,220 @@
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-android" viewBox="0 0 24 24"><path fill="#3ddc84" d="M17.6 9.48l1.84-3.18a.38.38 0 0 0-.66-.38l-1.86 3.22A11.4 11.4 0 0 0 12 8.1c-1.77 0-3.43.4-4.92 1.04L5.22 5.92a.38.38 0 0 0-.66.38l1.84 3.18A10.7 10.7 0 0 0 1 18h22a10.7 10.7 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></symbol>
+  <symbol id="i-windows" viewBox="0 0 24 24"><path fill="#0078d4" d="M2.5 2.5h9v9h-9zM12.5 2.5h9v9h-9zM2.5 12.5h9v9h-9zM12.5 12.5h9v9h-9z"/></symbol>
+</svg>
 <nav><div class="wrap">
   <a class="logo" href="#"><img src="icon.svg" alt="">Leitmo</a>
-  <div class="links"><a href="#funciones">Funciones</a><a href="#capturas">Capturas</a><a href="#instalar">Instalar</a><a href="#ayudar">Ayudar</a><a class="cta" href="#descargar">Descargar</a></div>
+  <div class="links">
+    <a href="#funciones" data-t="nav1">Funciones</a><a href="#capturas" data-t="nav2">Capturas</a><a href="#instalar" data-t="nav3">Instalar</a><a href="#ayudar" data-t="nav4">Ayudar</a>
+    <a class="cta" href="#descargar" data-t="nav5">Descargar</a>
+    <div class="lang" id="lang"><button data-l="es">ES</button><button data-l="en">EN</button><button data-l="fr">FR</button><button data-l="de">DE</button></div>
+  </div>
 </div></nav>
 
 <header class="hero"><div class="wrap">
   <div>
-    <h1>Tu música,<br><span>en una sola app.</span></h1>
-    <p class="lead">Leitmo es la app gratuita para músicos: aprende a leer notas jugando, afina, practica con metrónomo y lleva todas tus partituras contigo, con acompañamientos y grabación. Hecha por músicos, para músicos.</p>
+    <div class="ver"><span data-t="ver">Última versión</span>: <b id="ver">2.16</b></div>
+    <h1 data-t="h1">Tu música,<br><span>en una sola app.</span></h1>
+    <p class="lead" data-t="lead">Leitmo es la app gratuita para músicos: aprende a leer notas jugando, afina, practica con metrónomo y lleva todas tus partituras contigo, con acompañamientos y grabación. Hecha por músicos, para músicos.</p>
     <div class="btns" id="descargar">
-      <a class="btn android" href="https://drive.google.com/drive/folders/1EfDQbAJaXI8vXR6dJR_g4QTm95lWNRj9" target="_blank" rel="noopener">🤖 <span>Descargar para Android<small>Móviles y tablets · archivo .apk</small></span></a>
-      <a class="btn windows" href="https://drive.google.com/drive/folders/1EfDQbAJaXI8vXR6dJR_g4QTm95lWNRj9" target="_blank" rel="noopener">🪟 <span>Descargar para Windows<small>Ordenador · instalador .exe</small></span></a>
+      <a class="btn android" href="https://drive.google.com/drive/folders/1EfDQbAJaXI8vXR6dJR_g4QTm95lWNRj9" target="_blank" rel="noopener"><svg><use href="#i-android"/></svg><span><span data-t="dlA">Descargar para Android</span><small data-t="dlAs">Móviles y tablets</small></span></a>
+      <a class="btn windows" href="https://drive.google.com/drive/folders/1EfDQbAJaXI8vXR6dJR_g4QTm95lWNRj9" target="_blank" rel="noopener"><svg><use href="#i-windows"/></svg><span><span data-t="dlW">Descargar para Windows</span><small data-t="dlWs">Ordenador (Windows 10 y 11)</small></span></a>
     </div>
-    <div class="badges"><span>✔ Gratis</span><span>✔ Sin anuncios</span><span>✔ Sin cuentas</span><span>✔ Funciona sin internet</span><span>✔ Español · English · Français · Deutsch</span></div>
+    <div class="badges"><span data-t="b1">✔ Gratis</span><span data-t="b2">✔ Sin anuncios</span><span data-t="b3">✔ Sin cuentas</span><span data-t="b4">✔ Funciona sin internet</span><span>✔ Español · English · Français · Deutsch</span></div>
   </div>
-  <img class="shot" src="img/p0.jpg" alt="Pantalla de inicio de Leitmo">
+  <img class="shot" src="img/p0.jpg" alt="Leitmo">
 </div></header>
 
 <section id="funciones"><div class="wrap">
-  <h2>Todo lo que necesitas para estudiar</h2>
-  <p class="sub">Desde el primer día de solfeo hasta el ensayo general de la banda.</p>
+  <h2 data-t="fT">Todo lo que necesitas para estudiar</h2>
+  <p class="sub" data-t="fS">Desde el primer día de solfeo hasta el ensayo general de la banda.</p>
   <div class="grid">
-    <div class="card"><div class="ic">🎯</div><h3>Cazanotas: aprende a leer notas</h3><p>Un juego para reconocer notas en clave de sol, fa y do, con sostenidos y bemoles. Modo Carrera, jugadores y modo profesor.</p></div>
-    <div class="card"><div class="ic">🎚️</div><h3>Afinador</h3><p>Preciso y claro, para cualquier instrumento: de la tuba al flautín.</p></div>
-    <div class="card"><div class="ic">⏱️</div><h3>Metrónomo</h3><p>Compases, acentos y subdivisiones para estudiar a tempo.</p></div>
-    <div class="card"><div class="ic">🎼</div><h3>Biblioteca de partituras</h3><p>PDF, MusicXML e imágenes, con carpetas, favoritas, setlists y anotaciones encima de la partitura.</p></div>
-    <div class="card"><div class="ic">🎧</div><h3>Acompañamientos</h3><p>Pon el audio de la obra junto a la partitura, más lento sin cambiar el tono y repitiendo un fragmento.</p></div>
-    <div class="card"><div class="ic">🔴</div><h3>Grábate</h3><p>En audio o en vídeo mientras lees la partitura, con calidad alta. Tus grabaciones son solo tuyas.</p></div>
-    <div class="card"><div class="ic">📶</div><h3>Comparte sin internet</h3><p>Pasa partituras a un compañero que esté cerca, por Bluetooth y con un código de seguridad.</p></div>
-    <div class="card"><div class="ic">🖨️</div><h3>De papel a partitura digital</h3><p>Convierte un PDF o una foto en partitura que suena (MusicXML), con el ordenador.</p></div>
+    <div class="card"><div class="ic">🎯</div><h3 data-t="f1t">Cazanotas: aprende a leer notas</h3><p data-t="f1">Un juego para reconocer notas en clave de sol, fa y do, con sostenidos y bemoles. Modo Carrera, varios jugadores y modo profesor.</p></div>
+    <div class="card"><div class="ic">🎚️</div><h3 data-t="f2t">Afinador</h3><p data-t="f2">Preciso y claro, para cualquier instrumento: de la tuba al flautín.</p></div>
+    <div class="card"><div class="ic">⏱️</div><h3 data-t="f3t">Metrónomo</h3><p data-t="f3">Compases, acentos y subdivisiones para estudiar a tempo.</p></div>
+    <div class="card"><div class="ic">🎼</div><h3 data-t="f4t">Biblioteca de partituras</h3><p data-t="f4">PDF, MusicXML e imágenes, con carpetas, favoritas, setlists y anotaciones encima de la partitura.</p></div>
+    <div class="card"><div class="ic">🎧</div><h3 data-t="f5t">Acompañamientos</h3><p data-t="f5">Pon el audio de la obra junto a la partitura, más lento sin cambiar el tono y repitiendo un fragmento.</p></div>
+    <div class="card"><div class="ic">🔴</div><h3 data-t="f6t">Grábate</h3><p data-t="f6">En audio o en vídeo mientras lees la partitura, con calidad alta. Tus grabaciones son solo tuyas.</p></div>
+    <div class="card"><div class="ic">📶</div><h3 data-t="f7t">Comparte sin internet</h3><p data-t="f7">Pasa partituras a un compañero que esté cerca, por Bluetooth y con un código de seguridad.</p></div>
+    <div class="card"><div class="ic">🖨️</div><h3 data-t="f8t">De papel a partitura digital</h3><p data-t="f8">Convierte un PDF o una foto en una partitura que suena (MusicXML), con el ordenador.</p></div>
   </div>
 </div></section>
 
 <section id="capturas" class="dark"><div class="wrap">
-  <h2>Así es Leitmo</h2>
-  <p class="sub">Grande, clara y pensada para usar con el instrumento en la mano.</p>
+  <h2 data-t="cT">Así es Leitmo</h2>
+  <p class="sub" data-t="cS">Grande, clara y pensada para usar con el instrumento en la mano.</p>
   <div class="gallery">
-    <figure><img class="shot" src="img/p1.jpg" alt="Afinador" loading="lazy"><figcaption>Afinador</figcaption></figure>
-    <figure><img class="shot" src="img/p2.jpg" alt="Metrónomo" loading="lazy"><figcaption>Metrónomo</figcaption></figure>
-    <figure><img class="shot" src="img/p3.jpg" alt="Partituras" loading="lazy"><figcaption>Biblioteca de partituras</figcaption></figure>
+    <figure><img class="shot" src="img/p1.jpg" alt="" loading="lazy"><figcaption data-t="f2t">Afinador</figcaption></figure>
+    <figure><img class="shot" src="img/p2.jpg" alt="" loading="lazy"><figcaption data-t="f3t">Metrónomo</figcaption></figure>
+    <figure><img class="shot" src="img/p3.jpg" alt="" loading="lazy"><figcaption data-t="f4t">Biblioteca de partituras</figcaption></figure>
   </div>
 </div></section>
 
 <section><div class="wrap">
-  <h2>Para alumnos, profesores y bandas</h2>
-  <p class="sub">Leitmo nace en el día a día de una banda de música.</p>
+  <h2 data-t="wT">Para alumnos, profesores y bandas</h2>
+  <p class="sub" data-t="wS">Leitmo nace en el día a día de una banda de música.</p>
   <div class="grid">
-    <div class="card"><div class="ic">🧒</div><h3>Alumnos</h3><p>Aprenden a leer notas jugando y practican en casa con afinador y metrónomo.</p></div>
-    <div class="card"><div class="ic">👩‍🏫</div><h3>Profesores</h3><p>Modo profesor para seguir el progreso de cada jugador.</p></div>
-    <div class="card"><div class="ic">🎺</div><h3>Bandas y orquestas</h3><p>Todas las partituras del repertorio en la tablet, organizadas por setlists, y compartidas en el ensayo sin necesidad de internet.</p></div>
+    <div class="card"><div class="ic">🧒</div><h3 data-t="w1t">Alumnos</h3><p data-t="w1">Aprenden a leer notas jugando y practican en casa con afinador y metrónomo.</p></div>
+    <div class="card"><div class="ic">👩‍🏫</div><h3 data-t="w2t">Profesores</h3><p data-t="w2">Modo profesor para seguir el progreso de cada jugador.</p></div>
+    <div class="card"><div class="ic">🎺</div><h3 data-t="w3t">Bandas y orquestas</h3><p data-t="w3">Todas las partituras del repertorio en la tablet, organizadas por setlists, y compartidas en el ensayo sin necesidad de internet.</p></div>
   </div>
 </div></section>
 
 <section id="ayudar"><div class="wrap">
   <div class="donate-box">
     <div>
-      <h2>Ayuda a que Leitmo siga creciendo</h2>
-      <p style="margin:0;color:#5b4630;font-size:18px">Leitmo es gratis, sin anuncios y sin vender datos. La desarrolla una sola persona en su tiempo libre. Si te resulta útil, cualquier aportación ayuda a:</p>
-      <ul><li>añadir nuevas funciones que pedís los músicos,</li><li>mantenerla al día en Android y Windows,</li><li>y llevarla a más instrumentos e idiomas.</li></ul>
+      <h2 data-t="dT">Ayuda a que Leitmo siga creciendo</h2>
+      <p style="margin:0;color:#5b4630;font-size:18px" data-t="dP">Leitmo es gratis, sin anuncios y sin vender datos. La desarrolla una sola persona en su tiempo libre. Si te resulta útil, cualquier aportación ayuda a:</p>
+      <ul><li data-t="d1">añadir nuevas funciones que pedís los músicos,</li><li data-t="d2">mantenerla al día en Android y Windows,</li><li data-t="d3">y llevarla a más instrumentos e idiomas.</li></ul>
     </div>
     <div style="text-align:center">
-      <a class="btn donate" style="font-size:20px;padding:18px 30px" href="https://paypal.me/PhilipTuba" target="_blank" rel="noopener">♥ Donar con PayPal</a>
-      <p style="color:#5b4630;font-size:14.5px;margin:12px 0 0">También ayuda mucho compartirla con otros músicos<br>y enviar ideas desde ✉ Ideas dentro de la app.</p>
+      <a class="btn donate" style="font-size:20px;padding:18px 30px" href="https://paypal.me/PhilipTuba" target="_blank" rel="noopener" data-t="dB">♥ Donar con PayPal</a>
+      <p style="color:#5b4630;font-size:14.5px;margin:12px 0 0" data-t="dN">También ayuda mucho compartirla con otros músicos y enviar ideas desde ✉ Ideas dentro de la app.</p>
     </div>
   </div>
 </div></section>
 
 <section id="instalar" style="padding-top:0"><div class="wrap">
-  <h2>Cómo instalarla</h2>
-  <p class="sub">Es un momento. Después, la app avisa sola cuando hay versión nueva.</p>
+  <h2 data-t="iT">Cómo instalarla</h2>
+  <p class="sub" data-t="iS">Es un momento. Después, la app avisa sola cuando hay versión nueva.</p>
   <div class="grid" style="align-items:start">
-    <div><h3>🤖 Android (móvil o tablet)</h3><ol class="steps">
-      <li>Pulsa <b>Descargar para Android</b> y baja el archivo <b>Leitmo-….apk</b>.</li>
-      <li>Ábrelo. Si Android pregunta, permite <b>instalar apps de esta fuente</b>.</li>
-      <li>Pulsa <b>Instalar</b>. ¡Listo!</li></ol></div>
-    <div><h3>🪟 Windows (ordenador)</h3><ol class="steps">
-      <li>Pulsa <b>Descargar para Windows</b> y baja <b>Leitmo-Setup-….exe</b>.</li>
-      <li>Ábrelo. Si Windows avisa, pulsa <b>Más información → Ejecutar de todas formas</b>.</li>
-      <li>Se instala y se abre sola.</li></ol></div>
+    <div><h3 class="os"><svg><use href="#i-android"/></svg>Android</h3><ol class="steps">
+      <li data-t="a1">Pulsa <b>Descargar para Android</b> y baja el archivo <b>Leitmo-….apk</b>.</li>
+      <li data-t="a2">Ábrelo. Si Android pregunta, permite <b>instalar apps de esta fuente</b>.</li>
+      <li data-t="a3">Pulsa <b>Instalar</b>. ¡Listo!</li></ol></div>
+    <div><h3 class="os"><svg><use href="#i-windows"/></svg>Windows</h3><ol class="steps">
+      <li data-t="x1">Pulsa <b>Descargar para Windows</b> y baja <b>Leitmo-Setup-….exe</b>.</li>
+      <li data-t="x2">Ábrelo. Si Windows avisa, pulsa <b>Más información → Ejecutar de todas formas</b>.</li>
+      <li data-t="x3">Se instala y se abre sola.</li></ol></div>
   </div>
   <div style="margin-top:40px">
-    <details><summary>¿Es de verdad gratis?</summary><p>Sí. Sin anuncios, sin cuentas y sin suscripciones. Las donaciones son voluntarias.</p></details>
-    <details><summary>¿Qué datos recoge?</summary><p>Ninguno personal. Solo un recuento anónimo (un número al azar, la versión, si es tablet u ordenador y el idioma) para saber cuántos músicos la usan, y se puede desactivar en Ajustes. Tus partituras y grabaciones se quedan en tu aparato.</p></details>
-    <details><summary>¿Por qué no está en Google Play?</summary><p>De momento se distribuye directamente para mantenerla gratis y sin intermediarios. Descárgala solo desde esta página: Leitmo avisa si alguien instala una copia modificada.</p></details>
-    <details><summary>¿Funciona en iPhone o iPad?</summary><p>Todavía no. Está disponible para Android y Windows.</p></details>
+    <details><summary data-t="q1">¿Es de verdad gratis?</summary><p data-t="r1">Sí. Sin anuncios, sin cuentas y sin suscripciones. Las donaciones son voluntarias.</p></details>
+    <details><summary data-t="q2">¿Qué datos recoge?</summary><p data-t="r2">Ninguno personal. Solo un recuento anónimo (un número al azar, la versión, si es tablet u ordenador y el idioma) para saber cuántos músicos la usan, y se puede desactivar en Ajustes. Tus partituras y grabaciones se quedan en tu aparato.</p></details>
+    <details><summary data-t="q3">¿Por qué no está en Google Play?</summary><p data-t="r3">De momento se distribuye directamente para mantenerla gratis y sin intermediarios. Descárgala solo desde esta página: Leitmo avisa si alguien instala una copia modificada.</p></details>
+    <details><summary data-t="q4">¿Funciona en iPhone o iPad?</summary><p data-t="r4">Todavía no. Está disponible para Android y Windows.</p></details>
   </div>
 </div></section>
 
 <footer><div class="wrap">
-  <div><b style="color:#fff;font-size:18px">Leitmo</b><br>© <span id="y">2026</span> F. J. Arroyo Muelas. Todos los derechos reservados.<br><span class="dev">🚧 Proyecto en desarrollo</span></div>
-  <div>Contacto: <a href="mailto:cazanotasmusica@gmail.com">cazanotasmusica@gmail.com</a><br>Sonidos: FluidR3 GM (CC BY 3.0) · pdf.js · OpenSheetMusicDisplay</div>
+  <div><b style="color:#fff;font-size:18px">Leitmo</b><br>© <span id="y">2026</span> F. J. Arroyo Muelas. <span data-t="rights">Todos los derechos reservados.</span><br><span class="dev" data-t="devp">🚧 Proyecto en desarrollo</span></div>
+  <div><span data-t="contact">Contacto</span>: <a href="mailto:cazanotasmusica@gmail.com">cazanotasmusica@gmail.com</a><br><span data-t="sounds">Sonidos</span>: FluidR3 GM (CC BY 3.0) · pdf.js · OpenSheetMusicDisplay</div>
 </div></footer>
-<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+<script>
+const T = {
+en: {
+ title: 'Leitmo — the free app for musicians', nav1: 'Features', nav2: 'Screenshots', nav3: 'Install', nav4: 'Support', nav5: 'Download', ver: 'Latest version',
+ h1: 'Your music,<br><span>in one app.</span>',
+ lead: 'Leitmo is the free app for musicians: learn to read notes by playing, tune up, practise with the metronome and carry all your scores with you, with backing tracks and recording. Made by musicians, for musicians.',
+ dlA: 'Download for Android', dlAs: 'Phones and tablets', dlW: 'Download for Windows', dlWs: 'Computer (Windows 10 and 11)',
+ b1: '✔ Free', b2: '✔ No ads', b3: '✔ No accounts', b4: '✔ Works offline',
+ fT: 'Everything you need to practise', fS: 'From your first music-reading lesson to the band\'s dress rehearsal.',
+ f1t: 'Cazanotas: learn to read notes', f1: 'A game to recognise notes in treble, bass and C clefs, with sharps and flats. Race mode, several players and teacher mode.',
+ f2t: 'Tuner', f2: 'Precise and clear, for any instrument: from tuba to piccolo.',
+ f3t: 'Metronome', f3: 'Time signatures, accents and subdivisions to practise in time.',
+ f4t: 'Score library', f4: 'PDF, MusicXML and images, with folders, favourites, setlists and notes written on the score.',
+ f5t: 'Backing tracks', f5: 'Put the recording next to the score, slow it down without changing pitch and loop a passage.',
+ f6t: 'Record yourself', f6: 'Audio or video while reading the score, in high quality. Your recordings are yours alone.',
+ f7t: 'Share without internet', f7: 'Send scores to a nearby bandmate over Bluetooth, protected by a code.',
+ f8t: 'From paper to digital score', f8: 'Turn a PDF or a photo into a score that plays (MusicXML), using the computer.',
+ cT: 'This is Leitmo', cS: 'Big, clear and designed to use with your instrument in hand.',
+ wT: 'For students, teachers and bands', wS: 'Leitmo was born in the everyday life of a music band.',
+ w1t: 'Students', w1: 'They learn to read notes by playing and practise at home with the tuner and metronome.',
+ w2t: 'Teachers', w2: 'Teacher mode to follow each player\'s progress.',
+ w3t: 'Bands and orchestras', w3: 'The whole repertoire on the tablet, organised in setlists and shared at rehearsal without internet.',
+ dT: 'Help Leitmo keep growing', dP: 'Leitmo is free, ad-free and never sells data. It is developed by one person in their spare time. If you find it useful, any contribution helps to:',
+ d1: 'add new features musicians ask for,', d2: 'keep it up to date on Android and Windows,', d3: 'and bring it to more instruments and languages.',
+ dB: '♥ Donate with PayPal', dN: 'Sharing it with other musicians and sending ideas from ✉ Ideas in the app also helps a lot.',
+ iT: 'How to install it', iS: 'It only takes a moment. After that, the app tells you when there is a new version.',
+ a1: 'Tap <b>Download for Android</b> and get the <b>Leitmo-….apk</b> file.', a2: 'Open it. If Android asks, allow <b>installing apps from this source</b>.', a3: 'Tap <b>Install</b>. Done!',
+ x1: 'Click <b>Download for Windows</b> and get <b>Leitmo-Setup-….exe</b>.', x2: 'Open it. If Windows warns you, click <b>More info → Run anyway</b>.', x3: 'It installs and opens by itself.',
+ q1: 'Is it really free?', r1: 'Yes. No ads, no accounts and no subscriptions. Donations are optional.',
+ q2: 'What data does it collect?', r2: 'Nothing personal. Only an anonymous count (a random number, the version, tablet or computer, and the language) to know how many musicians use it, and you can turn it off in Settings. Your scores and recordings stay on your device.',
+ q3: 'Why isn\'t it on Google Play?', r3: 'For now it is distributed directly to keep it free and without middlemen. Only download it from this page: Leitmo warns you if someone installs a modified copy.',
+ q4: 'Does it work on iPhone or iPad?', r4: 'Not yet. It is available for Android and Windows.',
+ rights: 'All rights reserved.', devp: '🚧 Work in progress', contact: 'Contact', sounds: 'Sounds'
+},
+fr: {
+ title: 'Leitmo — l\'appli gratuite pour les musiciens', nav1: 'Fonctions', nav2: 'Captures', nav3: 'Installer', nav4: 'Soutenir', nav5: 'Télécharger', ver: 'Dernière version',
+ h1: 'Ta musique,<br><span>dans une seule appli.</span>',
+ lead: 'Leitmo est l\'appli gratuite pour les musiciens : apprends à lire les notes en jouant, accorde ton instrument, travaille avec le métronome et emporte toutes tes partitions, avec accompagnements et enregistrement. Faite par des musiciens, pour des musiciens.',
+ dlA: 'Télécharger pour Android', dlAs: 'Téléphones et tablettes', dlW: 'Télécharger pour Windows', dlWs: 'Ordinateur (Windows 10 et 11)',
+ b1: '✔ Gratuite', b2: '✔ Sans publicité', b3: '✔ Sans compte', b4: '✔ Fonctionne hors ligne',
+ fT: 'Tout ce qu\'il faut pour travailler', fS: 'Du premier cours de solfège à la répétition générale de l\'harmonie.',
+ f1t: 'Cazanotas : apprendre à lire les notes', f1: 'Un jeu pour reconnaître les notes en clé de sol, de fa et d\'ut, avec dièses et bémols. Mode Course, plusieurs joueurs et mode professeur.',
+ f2t: 'Accordeur', f2: 'Précis et clair, pour tous les instruments : du tuba au piccolo.',
+ f3t: 'Métronome', f3: 'Mesures, accents et subdivisions pour travailler en rythme.',
+ f4t: 'Bibliothèque de partitions', f4: 'PDF, MusicXML et images, avec dossiers, favoris, setlists et annotations sur la partition.',
+ f5t: 'Accompagnements', f5: 'Mets l\'enregistrement à côté de la partition, plus lent sans changer la hauteur, et répète un passage.',
+ f6t: 'Enregistre-toi', f6: 'En audio ou en vidéo en lisant la partition, en haute qualité. Tes enregistrements n\'appartiennent qu\'à toi.',
+ f7t: 'Partage sans internet', f7: 'Envoie des partitions à un camarade proche, par Bluetooth et avec un code de sécurité.',
+ f8t: 'Du papier à la partition numérique', f8: 'Transforme un PDF ou une photo en partition qui sonne (MusicXML), avec l\'ordinateur.',
+ cT: 'Voici Leitmo', cS: 'Grande, claire et pensée pour être utilisée l\'instrument à la main.',
+ wT: 'Pour élèves, professeurs et ensembles', wS: 'Leitmo est née dans le quotidien d\'une harmonie.',
+ w1t: 'Élèves', w1: 'Ils apprennent à lire les notes en jouant et s\'exercent à la maison avec l\'accordeur et le métronome.',
+ w2t: 'Professeurs', w2: 'Mode professeur pour suivre les progrès de chaque joueur.',
+ w3t: 'Harmonies et orchestres', w3: 'Tout le répertoire sur la tablette, organisé en setlists et partagé en répétition sans internet.',
+ dT: 'Aide Leitmo à grandir', dP: 'Leitmo est gratuite, sans publicité et ne vend aucune donnée. Elle est développée par une seule personne sur son temps libre. Si elle t\'est utile, toute contribution aide à :',
+ d1: 'ajouter les fonctions que demandent les musiciens,', d2: 'la maintenir à jour sur Android et Windows,', d3: 'et l\'ouvrir à plus d\'instruments et de langues.',
+ dB: '♥ Faire un don avec PayPal', dN: 'La partager avec d\'autres musiciens et envoyer des idées depuis ✉ Idées dans l\'appli aide aussi beaucoup.',
+ iT: 'Comment l\'installer', iS: 'C\'est rapide. Ensuite, l\'appli te prévient quand une nouvelle version sort.',
+ a1: 'Appuie sur <b>Télécharger pour Android</b> et récupère le fichier <b>Leitmo-….apk</b>.', a2: 'Ouvre-le. Si Android le demande, autorise <b>l\'installation d\'applis depuis cette source</b>.', a3: 'Appuie sur <b>Installer</b>. C\'est fait !',
+ x1: 'Clique sur <b>Télécharger pour Windows</b> et récupère <b>Leitmo-Setup-….exe</b>.', x2: 'Ouvre-le. Si Windows avertit, clique sur <b>Informations complémentaires → Exécuter quand même</b>.', x3: 'Elle s\'installe et s\'ouvre toute seule.',
+ q1: 'Est-elle vraiment gratuite ?', r1: 'Oui. Sans publicité, sans compte et sans abonnement. Les dons sont facultatifs.',
+ q2: 'Quelles données collecte-t-elle ?', r2: 'Aucune donnée personnelle. Seulement un comptage anonyme (un nombre aléatoire, la version, tablette ou ordinateur, et la langue) pour savoir combien de musiciens l\'utilisent, désactivable dans les Réglages. Tes partitions et enregistrements restent sur ton appareil.',
+ q3: 'Pourquoi n\'est-elle pas sur Google Play ?', r3: 'Pour l\'instant, elle est distribuée directement pour rester gratuite et sans intermédiaire. Télécharge-la uniquement depuis cette page : Leitmo prévient si quelqu\'un installe une copie modifiée.',
+ q4: 'Fonctionne-t-elle sur iPhone ou iPad ?', r4: 'Pas encore. Elle est disponible pour Android et Windows.',
+ rights: 'Tous droits réservés.', devp: '🚧 Projet en développement', contact: 'Contact', sounds: 'Sons'
+},
+de: {
+ title: 'Leitmo — die kostenlose App für Musiker', nav1: 'Funktionen', nav2: 'Bilder', nav3: 'Installieren', nav4: 'Unterstützen', nav5: 'Herunterladen', ver: 'Neueste Version',
+ h1: 'Deine Musik,<br><span>in einer App.</span>',
+ lead: 'Leitmo ist die kostenlose App für Musiker: spielerisch Noten lesen lernen, stimmen, mit dem Metronom üben und alle Noten immer dabeihaben, mit Begleitungen und Aufnahme. Von Musikern, für Musiker.',
+ dlA: 'Für Android herunterladen', dlAs: 'Handys und Tablets', dlW: 'Für Windows herunterladen', dlWs: 'Computer (Windows 10 und 11)',
+ b1: '✔ Kostenlos', b2: '✔ Keine Werbung', b3: '✔ Kein Konto', b4: '✔ Funktioniert offline',
+ fT: 'Alles, was du zum Üben brauchst', fS: 'Von der ersten Notenlehre-Stunde bis zur Generalprobe des Orchesters.',
+ f1t: 'Cazanotas: Noten lesen lernen', f1: 'Ein Spiel, um Noten im Violin-, Bass- und C-Schlüssel zu erkennen, mit Kreuzen und Bs. Rennmodus, mehrere Spieler und Lehrermodus.',
+ f2t: 'Stimmgerät', f2: 'Genau und übersichtlich, für jedes Instrument: von der Tuba bis zur Piccoloflöte.',
+ f3t: 'Metronom', f3: 'Taktarten, Betonungen und Unterteilungen, um im Takt zu üben.',
+ f4t: 'Notenbibliothek', f4: 'PDF, MusicXML und Bilder, mit Ordnern, Favoriten, Setlists und Anmerkungen direkt auf den Noten.',
+ f5t: 'Begleitungen', f5: 'Die Aufnahme neben den Noten: langsamer ohne Tonhöhenänderung und Stellen in Schleife.',
+ f6t: 'Nimm dich auf', f6: 'Audio oder Video beim Lesen der Noten, in hoher Qualität. Deine Aufnahmen gehören nur dir.',
+ f7t: 'Teilen ohne Internet', f7: 'Schicke Noten an jemanden in der Nähe, per Bluetooth und mit Sicherheitscode.',
+ f8t: 'Vom Papier zur digitalen Partitur', f8: 'Mach aus einem PDF oder Foto Noten, die klingen (MusicXML), mit dem Computer.',
+ cT: 'So sieht Leitmo aus', cS: 'Groß, klar und gemacht für die Nutzung mit dem Instrument in der Hand.',
+ wT: 'Für Schüler, Lehrer und Ensembles', wS: 'Leitmo ist im Alltag eines Musikvereins entstanden.',
+ w1t: 'Schüler', w1: 'Sie lernen spielerisch Noten lesen und üben zu Hause mit Stimmgerät und Metronom.',
+ w2t: 'Lehrer', w2: 'Lehrermodus, um den Fortschritt jedes Spielers zu verfolgen.',
+ w3t: 'Blasorchester und Orchester', w3: 'Das ganze Repertoire auf dem Tablet, in Setlists geordnet und in der Probe ohne Internet geteilt.',
+ dT: 'Hilf Leitmo zu wachsen', dP: 'Leitmo ist kostenlos, werbefrei und verkauft keine Daten. Sie wird von einer einzigen Person in ihrer Freizeit entwickelt. Wenn sie dir nützt, hilft jeder Beitrag:',
+ d1: 'neue Funktionen hinzuzufügen, die Musiker sich wünschen,', d2: 'sie auf Android und Windows aktuell zu halten,', d3: 'und sie für mehr Instrumente und Sprachen zu öffnen.',
+ dB: '♥ Mit PayPal spenden', dN: 'Es hilft auch sehr, sie mit anderen Musikern zu teilen und Ideen über ✉ Ideen in der App zu schicken.',
+ iT: 'So installierst du sie', iS: 'Das geht schnell. Danach meldet die App sich selbst, wenn es eine neue Version gibt.',
+ a1: 'Tippe auf <b>Für Android herunterladen</b> und lade die Datei <b>Leitmo-….apk</b> herunter.', a2: 'Öffne sie. Wenn Android fragt, erlaube die <b>Installation von Apps aus dieser Quelle</b>.', a3: 'Tippe auf <b>Installieren</b>. Fertig!',
+ x1: 'Klicke auf <b>Für Windows herunterladen</b> und lade <b>Leitmo-Setup-….exe</b> herunter.', x2: 'Öffne sie. Wenn Windows warnt, klicke auf <b>Weitere Informationen → Trotzdem ausführen</b>.', x3: 'Sie installiert sich und startet von selbst.',
+ q1: 'Ist sie wirklich kostenlos?', r1: 'Ja. Ohne Werbung, ohne Konto und ohne Abo. Spenden sind freiwillig.',
+ q2: 'Welche Daten sammelt sie?', r2: 'Keine persönlichen. Nur eine anonyme Zählung (eine Zufallszahl, die Version, Tablet oder Computer und die Sprache), um zu wissen, wie viele Musiker sie nutzen; abschaltbar in den Einstellungen. Deine Noten und Aufnahmen bleiben auf deinem Gerät.',
+ q3: 'Warum ist sie nicht bei Google Play?', r3: 'Vorerst wird sie direkt verteilt, damit sie kostenlos und ohne Zwischenhändler bleibt. Lade sie nur von dieser Seite herunter: Leitmo warnt, wenn jemand eine veränderte Kopie installiert.',
+ q4: 'Funktioniert sie auf iPhone oder iPad?', r4: 'Noch nicht. Sie ist für Android und Windows verfügbar.',
+ rights: 'Alle Rechte vorbehalten.', devp: '🚧 Projekt in Entwicklung', contact: 'Kontakt', sounds: 'Klänge'
+}};
+const ES = { title: document.title };
+document.querySelectorAll('[data-t]').forEach((e) => { if (!(e.dataset.t in ES)) ES[e.dataset.t] = e.innerHTML; });
+function setLang(l) {
+  if (!T[l]) l = 'es';
+  const d = l === 'es' ? ES : T[l];
+  document.documentElement.lang = l; document.title = d.title || ES.title;
+  document.querySelectorAll('[data-t]').forEach((e) => { const v = d[e.dataset.t]; if (v != null) e.innerHTML = v; });
+  document.querySelectorAll('#lang button').forEach((b) => b.classList.toggle('on', b.dataset.l === l));
+  try { localStorage.setItem('leitmo_lang', l); } catch (e) {}
+}
+document.getElementById('lang').onclick = (e) => { const b = e.target.closest('[data-l]'); if (b) setLang(b.dataset.l); };
+const q = new URLSearchParams(location.search).get('lang');
+let saved = null; try { saved = localStorage.getItem('leitmo_lang'); } catch (e) {}
+setLang(q || saved || 'es');
+document.getElementById('y').textContent = new Date().getFullYear();
+</script>
 </body>
 </html>
