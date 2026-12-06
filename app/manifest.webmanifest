@@ -1,0 +1,23 @@
+{
+ "name": "Leitmo",
+ "short_name": "Leitmo",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#1e1a55",
+ "theme_color": "#1e1a55",
+ "description": "Cazanotas, afinador y metrónomo",
+ "icons": [
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}
