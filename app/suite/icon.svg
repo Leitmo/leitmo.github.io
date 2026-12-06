@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Icono de Leitmo (2.17): corchea dorada que suena sobre un pentagrama nocturno.
+       El grupo id="fg" es lo que make-icons.js encoge para la zona segura del icono adaptable de Android. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A2470"/><stop offset="1" stop-color="#120F38"/></linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE08A"/><stop offset=".55" stop-color="#FFC531"/><stop offset="1" stop-color="#F08C2E"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <g stroke="#fff" stroke-opacity=".14" stroke-width="7"><path d="M0 176H512M0 224H512M0 272H512M0 320H512M0 368H512"/></g>
+  <g id="fg">
+    <g fill="url(#g)">
+      <ellipse cx="160" cy="356" rx="66" ry="47" transform="rotate(-22 160 356)"/>
+      <rect x="188" y="104" width="36" height="256" rx="6"/>
+      <path d="M218 104 C226 154 296 170 300 244 C302 276 290 298 276 312 C294 268 288 222 218 186 Z"/>
+    </g>
+    <g fill="none" stroke="url(#g)" stroke-linecap="round" stroke-width="24">
+      <path d="M330 226 A48 48 0 0 1 330 300"/>
+      <path d="M364 196 A88 88 0 0 1 364 330" opacity=".75"/>
+      <path d="M398 166 A128 128 0 0 1 398 360" opacity=".5"/>
+    </g>
+  </g>
+</svg>
