@@ -40,10 +40,9 @@
   .btn:hover { transform: translateY(-2px); box-shadow: 0 10px 24px #0004; }
   .btn small { display: block; font-weight: 500; font-size: 12.5px; opacity: .75; }
   .btn svg { width: 34px; height: 34px; flex: none; }
-  .btn.android, .btn.windows { background: #fff; color: var(--ink); }
   .btn.donate { background: var(--gold); color: var(--ink); }
-  .btn.web { background: #ffffff1f; color: #fff; border: 2px solid #ffffff66; }
-  .btn.web .gl { font-size: 28px; width: 34px; text-align: center; }
+  .btn.android, .btn.windows, .btn.apple { background: #fff; color: var(--ink); }
+  .iosnote { margin: 14px 0 0; font-size: 14.5px; line-height: 1.5; background: #ffffff17; border: 1px solid #ffffff33; border-radius: 14px; padding: 10px 14px; max-width: 40em; }
   .badges { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 10px; font-size: 14px; }
   .badges span { background: #ffffff1c; padding: 5px 12px; border-radius: 999px; }
   .shot { border-radius: 16px; box-shadow: 0 30px 60px #0007; width: 100%; display: block; border: 1px solid #ffffff33; }
@@ -76,6 +75,7 @@
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-android" viewBox="0 0 24 24"><path fill="#3ddc84" d="M17.6 9.48l1.84-3.18a.38.38 0 0 0-.66-.38l-1.86 3.22A11.4 11.4 0 0 0 12 8.1c-1.77 0-3.43.4-4.92 1.04L5.22 5.92a.38.38 0 0 0-.66.38l1.84 3.18A10.7 10.7 0 0 0 1 18h22a10.7 10.7 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></symbol>
+  <symbol id="i-apple" viewBox="0 0 24 24"><path fill="#111" d="M12.15 6.9c-.95 0-2.42-1.08-3.96-1.04-2.04.03-3.91 1.18-4.96 3.01-2.12 3.68-.55 9.1 1.52 12.09 1.01 1.45 2.2 3.09 3.79 3.04 1.52-.07 2.09-.99 3.94-.99 1.83 0 2.35.99 3.96.95 1.64-.03 2.68-1.48 3.68-2.95 1.16-1.69 1.64-3.33 1.66-3.42-.04-.01-3.18-1.22-3.22-4.86-.03-3.04 2.48-4.49 2.6-4.56-1.43-2.09-3.62-2.32-4.39-2.38-2-.16-3.68 1.09-4.61 1.09zM15.53 3.83c.84-1.01 1.4-2.43 1.25-3.83-1.21.05-2.66.81-3.53 1.82-.78.9-1.45 2.34-1.27 3.71 1.34.1 2.71-.69 3.56-1.7z"/></symbol>
   <symbol id="i-windows" viewBox="0 0 24 24"><path fill="#0078d4" d="M2.5 2.5h9v9h-9zM12.5 2.5h9v9h-9zM2.5 12.5h9v9h-9zM12.5 12.5h9v9h-9z"/></symbol>
 </svg>
 <nav><div class="wrap">
@@ -95,8 +95,9 @@
     <div class="btns" id="descargar">
       <a class="btn android" id="dl-android" href="https://drive.usercontent.google.com/download?id=1Z2e_LiKG1MPuAQ24wvqR3P5RpcZMQmnQ&amp;export=download&amp;confirm=t"><svg><use href="#i-android"/></svg><span><span data-t="dlA">Descargar para Android</span><small data-t="dlAs">Móviles y tablets</small></span></a>
       <a class="btn windows" id="dl-windows" href="https://drive.usercontent.google.com/download?id=1NYh3lzDOi2k8BzCpUW5x9dYVfc7pGpYg&amp;export=download&amp;confirm=t"><svg><use href="#i-windows"/></svg><span><span data-t="dlW">Descargar para Windows</span><small data-t="dlWs">Ordenador (Windows 10 y 11)</small></span></a>
-      <a class="btn web" id="go-web" href="app/"><span class="gl">🌐</span><span><span data-t="dlO">Usar en el navegador</span><small data-t="dlOs">iPhone, iPad y Mac · sin instalar</small></span></a>
+      <a class="btn apple" id="go-web" href="app/"><svg><use href="#i-apple"/></svg><span><span data-t="dlO">iPhone, iPad y Mac</span><small data-t="dlOs">Versión web · sin instalar</small></span></a>
     </div>
+    <p class="iosnote" data-t="dlOn">📲 <b>iPhone y iPad:</b> abre la versión web en Safari, pulsa <b>Compartir</b> y <b>«Añadir a pantalla de inicio»</b>. Te quedará el icono de Leitmo como una app más: al tocarlo se abre directamente, a pantalla completa y sin las barras de Safari. <b>Mac:</b> en Safari, <b>Archivo → Añadir al Dock</b>.</p>
     <div class="badges"><span data-t="b1">✔ Gratis</span><span data-t="b2">✔ Sin anuncios</span><span data-t="b3">✔ Sin cuentas</span><span data-t="b4">✔ Funciona sin internet</span><span>✔ Español · English · Français · Deutsch</span></div>
   </div>
   <img class="shot" src="img/p0.jpg" alt="Leitmo">
@@ -165,8 +166,8 @@
       <li data-t="x2">Ábrelo. Si Windows avisa, pulsa <b>Más información → Ejecutar de todas formas</b>.</li>
       <li data-t="x3">Se instala y se abre sola.</li></ol></div>
     <div><h3 class="os"><span style="font-size:28px">🌐</span><span data-t="oT">iPhone, iPad y Mac</span></h3><ol class="steps">
-      <li data-t="o1">Abre <a href="app/"><b>leitmo.github.io/app</b></a> en Safari (o pulsa <b>Usar en el navegador</b>).</li>
-      <li data-t="o2">En iPhone y iPad: <b>Compartir → Añadir a pantalla de inicio</b>. Tendrás el icono de Leitmo como una app más.</li>
+      <li data-t="o1">Abre <a href="app/"><b>leitmo.github.io/app</b></a> en Safari (o pulsa <b>iPhone, iPad y Mac</b> arriba).</li>
+      <li data-t="o2">En iPhone y iPad: <b>Compartir → Añadir a pantalla de inicio</b>. Tendrás el icono de Leitmo como una app más, y al abrirla desde él se ve a <b>pantalla completa</b>. En Mac: <b>Archivo → Añadir al Dock</b>.</li>
       <li data-t="o3">Ahí tienes el <b>Cazanotas</b> (con el entreno de oído), el <b>afinador</b> y el <b>metrónomo</b>. Las <b>partituras</b> solo están, de momento, en la app de Android y Windows.</li></ol></div>
   </div>
   <div style="margin-top:40px">
@@ -215,13 +216,14 @@ en: {
  q4: "Does it work on iPhone, iPad or Mac?",
  r4: "Yes, in the browser: Cazanotas, the tuner and the metronome work at <a href=\"app/\">leitmo.github.io/app</a>, with nothing to install. The full app, with scores, is for Android and Windows for now.",
  nav6: "Use online",
- dlO: "Use in the browser",
- dlOs: "iPhone, iPad and Mac · no install",
+ dlO: "iPhone, iPad and Mac",
+ dlOn: "📲 <b>iPhone and iPad:</b> open the web version in Safari, tap <b>Share</b> and <b>“Add to Home Screen”</b>. You will get the Leitmo icon like any other app: tapping it opens Leitmo straight away, full screen and without Safari’s bars. <b>Mac:</b> in Safari, <b>File → Add to Dock</b>.",
+ dlOs: "Web version · no install",
  f9t: "Train your ear",
  f9: "Interval exercises, from 2nds to octaves, melodic and harmonic, with the instrument you choose.",
  oT: "iPhone, iPad and Mac",
- o1: "Open <a href=\"app/\"><b>leitmo.github.io/app</b></a> in Safari (or tap <b>Use in the browser</b>).",
- o2: "On iPhone and iPad: <b>Share → Add to Home Screen</b>. You will have the Leitmo icon like any other app.",
+ o1: "Open <a href=\"app/\"><b>leitmo.github.io/app</b></a> in Safari (or tap <b>iPhone, iPad and Mac</b> above).",
+ o2: "On iPhone and iPad: <b>Share → Add to Home Screen</b>. You will have the Leitmo icon like any other app, and opening it from there shows it <b>full screen</b>. On Mac: <b>File → Add to Dock</b>.",
  o3: "There you have <b>Cazanotas</b> (with ear training), the <b>tuner</b> and the <b>metronome</b>. <b>Scores</b> are only in the Android and Windows app for now.",
  rights: 'All rights reserved.', devp: '🚧 Work in progress', contact: 'Contact', sounds: 'Sounds'
 },
@@ -257,13 +259,14 @@ fr: {
  q4: "Fonctionne-t-elle sur iPhone, iPad ou Mac ?",
  r4: "Oui, dans le navigateur : Cazanotas, l’accordeur et le métronome fonctionnent sur <a href=\"app/\">leitmo.github.io/app</a>, sans rien installer. L’appli complète, avec les partitions, est pour l’instant sur Android et Windows.",
  nav6: "En ligne",
- dlO: "Utiliser dans le navigateur",
- dlOs: "iPhone, iPad et Mac · sans installer",
+ dlO: "iPhone, iPad et Mac",
+ dlOn: "📲 <b>iPhone et iPad :</b> ouvre la version web dans Safari, touche <b>Partager</b> puis <b>« Sur l’écran d’accueil »</b>. Tu auras l’icône de Leitmo comme une autre appli : en la touchant, Leitmo s’ouvre directement, en plein écran et sans les barres de Safari. <b>Mac :</b> dans Safari, <b>Fichier → Ajouter au Dock</b>.",
+ dlOs: "Version web · sans installer",
  f9t: "Entraîne ton oreille",
  f9: "Exercices d’intervalles, de la seconde à l’octave, mélodiques et harmoniques, avec l’instrument de ton choix.",
  oT: "iPhone, iPad et Mac",
- o1: "Ouvre <a href=\"app/\"><b>leitmo.github.io/app</b></a> dans Safari (ou touche <b>Utiliser dans le navigateur</b>).",
- o2: "Sur iPhone et iPad : <b>Partager → Sur l’écran d’accueil</b>. Tu auras l’icône de Leitmo comme une autre appli.",
+ o1: "Ouvre <a href=\"app/\"><b>leitmo.github.io/app</b></a> dans Safari (ou touche <b>iPhone, iPad et Mac</b> en haut).",
+ o2: "Sur iPhone et iPad : <b>Partager → Sur l’écran d’accueil</b>. Tu auras l’icône de Leitmo comme une autre appli, et en l’ouvrant depuis là, elle s’affiche en <b>plein écran</b>. Sur Mac : <b>Fichier → Ajouter au Dock</b>.",
  o3: "Tu y trouveras <b>Cazanotas</b> (avec l’entraînement de l’oreille), l’<b>accordeur</b> et le <b>métronome</b>. Les <b>partitions</b> ne sont pour l’instant que dans l’appli Android et Windows.",
  rights: 'Tous droits réservés.', devp: '🚧 Projet en développement', contact: 'Contact', sounds: 'Sons'
 },
@@ -299,13 +302,14 @@ de: {
  q4: "Funktioniert sie auf iPhone, iPad oder Mac?",
  r4: "Ja, im Browser: Cazanotas, Stimmgerät und Metronom laufen unter <a href=\"app/\">leitmo.github.io/app</a>, ohne Installation. Die vollständige App mit Noten gibt es vorerst für Android und Windows.",
  nav6: "Online nutzen",
- dlO: "Im Browser nutzen",
- dlOs: "iPhone, iPad und Mac · ohne Installation",
+ dlO: "iPhone, iPad und Mac",
+ dlOn: "📲 <b>iPhone und iPad:</b> Öffne die Web-Version in Safari, tippe auf <b>Teilen</b> und <b>„Zum Home-Bildschirm“</b>. Dann hast du das Leitmo-Symbol wie jede andere App: Ein Tipp darauf öffnet Leitmo direkt, im Vollbild und ohne die Leisten von Safari. <b>Mac:</b> in Safari <b>Ablage → Zum Dock hinzufügen</b>.",
+ dlOs: "Web-Version · ohne Installation",
  f9t: "Gehörbildung",
  f9: "Intervallübungen von der Sekunde bis zur Oktave, melodisch und harmonisch, mit dem Instrument deiner Wahl.",
  oT: "iPhone, iPad und Mac",
- o1: "Öffne <a href=\"app/\"><b>leitmo.github.io/app</b></a> in Safari (oder tippe auf <b>Im Browser nutzen</b>).",
- o2: "Auf iPhone und iPad: <b>Teilen → Zum Home-Bildschirm</b>. Dann hast du das Leitmo-Symbol wie jede andere App.",
+ o1: "Öffne <a href=\"app/\"><b>leitmo.github.io/app</b></a> in Safari (oder tippe oben auf <b>iPhone, iPad und Mac</b>).",
+ o2: "Auf iPhone und iPad: <b>Teilen → Zum Home-Bildschirm</b>. Dann hast du das Leitmo-Symbol wie jede andere App, und von dort geöffnet läuft sie im <b>Vollbild</b>. Am Mac: <b>Ablage → Zum Dock hinzufügen</b>.",
  o3: "Dort findest du <b>Cazanotas</b> (mit Gehörbildung), das <b>Stimmgerät</b> und das <b>Metronom</b>. <b>Noten</b> gibt es vorerst nur in der App für Android und Windows.",
  rights: 'Alle Rechte vorbehalten.', devp: '🚧 Projekt in Entwicklung', contact: 'Kontakt', sounds: 'Klänge'
 }};
