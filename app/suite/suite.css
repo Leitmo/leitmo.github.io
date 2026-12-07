@@ -476,3 +476,14 @@ body:has(.cz-panel.on) #cz-lang{display:none!important}
 .scn-pg [data-rot]{position:absolute;bottom:6px;left:6px}.scn-pg [data-del]{position:absolute;bottom:6px;right:6px}
 
 .cz-tuba{width:1.35em;height:1.35em;vertical-align:-.3em;margin-right:2px}
+
+/* ✂ Recortar páginas */
+.crp-wrap{text-align:center;background:#e9ecf5;border-radius:12px;padding:10px}
+.crp-stage{position:relative;display:inline-block;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;vertical-align:top}
+.crp-stage canvas{display:block;max-width:100%;max-height:60vh;width:auto;height:auto;background:#fff}
+.crp-box{position:absolute;border:3px solid #ff5a36;box-shadow:0 0 0 9999px rgba(20,20,40,.45);cursor:move;box-sizing:border-box}
+.crp-box i{position:absolute;width:28px;height:28px;margin:-14px 0 0 -14px;background:#ff5a36;border:3px solid #fff;border-radius:50%;box-shadow:0 1px 4px rgba(0,0,0,.4)}
+.crp-box i[data-h=nw]{left:0;top:0;cursor:nwse-resize}.crp-box i[data-h=ne]{left:100%;top:0;cursor:nesw-resize}
+.crp-box i[data-h=sw]{left:0;top:100%;cursor:nesw-resize}.crp-box i[data-h=se]{left:100%;top:100%;cursor:nwse-resize}
+.crp-box i[data-h=n]{left:50%;top:0;cursor:ns-resize}.crp-box i[data-h=s]{left:50%;top:100%;cursor:ns-resize}
+.crp-box i[data-h=w]{left:0;top:50%;cursor:ew-resize}.crp-box i[data-h=e]{left:100%;top:50%;cursor:ew-resize}
